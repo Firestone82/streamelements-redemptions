@@ -5,6 +5,8 @@ StreamElements store items and inspect the redemptions for any single item —
 paginated, filterable by date, sortable, groupable per user, and exportable to
 CSV or TXT.
 
+**Live:** <https://firestone82.github.io/streamelements-redemptions/>
+
 There is no server. The page calls `api.streamelements.com` directly from
 your browser using your personal StreamElements token, which you paste once
 into a login screen. The token is stored only in this browser's
@@ -37,11 +39,10 @@ into a login screen. The token is stored only in this browser's
 
 ## Running locally
 
-No build step or install needed — it's plain HTML/JS. Serve the `public/`
-folder with any static file server, e.g.:
+No build step or install needed — it's plain HTML/JS. Serve the
+repository folder with any static file server, e.g.:
 
 ```bash
-cd public
 python3 -m http.server 8000   # or: npx serve
 ```
 
@@ -53,3 +54,7 @@ Your token lives only in this browser's `localStorage` — it is never sent to
 any server other than StreamElements. If it's ever been pasted somewhere
 else, shared, or committed to a repo, regenerate it from the channels
 dashboard immediately.
+
+## License
+
+[MIT](LICENSE). Not affiliated with StreamElements.
